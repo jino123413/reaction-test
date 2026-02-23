@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { TestResult } from '../types';
 import { LightningIcon } from './BrandIcons';
 import { LevelGuideModal } from './LevelGuideModal';
+import BannerAd from './BannerAd';
 
 interface Props {
   result: TestResult;
@@ -105,6 +106,11 @@ export function ResultScreen({ result, onRetry, onOtherMode, onProfile }: Props)
         <span className="ad-badge">AD</span>
       </button>
       <p className="ad-notice">광고 시청 후 종합 프로필을 확인할 수 있어요</p>
+
+      {/* Banner Ad */}
+      <div style={{ marginTop: 16, paddingBottom: 8 }}>
+        <BannerAd adGroupId="ait.v2.live.8cca76c8f3d84037" />
+      </div>
     </div>
   );
 }
